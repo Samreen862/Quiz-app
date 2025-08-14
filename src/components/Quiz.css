@@ -1,0 +1,114 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  font-family: 'Segoe UI', sans-serif;
+
+}
+.container {
+  width: 640px;
+  display: flex;
+  flex-direction: column;
+  background-color: #f5f0e9;
+  gap: 15px;
+  border-radius: 30px;
+  padding: 40px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+
+
+.container hr {
+  border: none;
+  height: 5px;
+  width: 500px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  border-radius: 5px;
+}
+
+
+.container h2 {
+  font-weight: 500;
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+
+.container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.container ul li {
+  display: flex;
+  align-items: center;
+  height: 60px;
+  padding: 0 15px;
+  border: 1px solid #686868;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 18px;
+  background-color: white;
+  transition: background 0.3s;
+  cursor: pointer;
+}
+
+.container ul li:hover {
+  background-color: #e0e0e0;
+}
+.container  button{
+    margin: auto;
+    width: 150px;
+    height: 40px;
+     background: linear-gradient(135deg, #74ebd5, #acb6e5);
+    color: #fff;
+    font-size: 25px;
+    font-weight: 500;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.container .index{
+    margin: auto;
+    font-size: 18px;
+
+
+}
+.container .correct {
+background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  border: 2px solid #28a745; 
+  color: #323e6f;
+  font-weight: bold;
+   transition: all 0.3s ease;
+}
+
+.container .Wrong {
+  background-color: #f8d7da; 
+  border: 2px solid #dc3545; 
+  color: #c16d75;
+  font-weight: bold;
+   transition: all 0.3s ease;
+}
+
+.btn {
+   margin: auto;
+    width: 150px;
+    height: 40px;
+     background: linear-gradient(135deg, #74ebd5, #acb6e5);
+    color: #fff;
+    font-size: 25px;
+    font-weight: 500;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #f0f0f0;
+}
